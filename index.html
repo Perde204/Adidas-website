@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Подключение Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+  <title>Привет мир!</title>
+</head>
+
+<body>
+  <!-- Навигационная панель -->
+  <nav class="navbar navbar-expand-lg bg-white navbar-light">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">ADIDAS </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+        <div id="cart-header" class="d-flex align-items-center">
+          <button id="cart-button" class="btn btn-secondary d-flex align-items-center">
+            <span id="cart-icon" class="material-icons">КОРЗИНА</span>
+            <span id="cart-count" class="badge bg-danger ms-2">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Основной контент страницы -->
+  <section class="test">
+    <div class="container">
+      <h1>ADIDAS</h1>
+      <div class="row">
+        <!-- Пример карточки товара -->
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="https://megasport.ua/api/s3/images/megasport-dev/products/3555570144/65d8510a7a14f-6389105.jpeg"
+              class="card-img-top" alt="Product Image">
+            <div class="card-body">
+              <h5 class="card-title">Кроссовки</h5>
+              <p class="card-text">Удобные и стильные кроссовки для бега.</p>
+              <div class="right-section">
+                <button class="btn btn-primary add-to-cart-btn" data-product-id="1" data-product-name="Кроссовки"
+                  data-product-price="2000">Добавить в корзину</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="https://megasport.ua/api/s3/images/megasport-dev/products/3555570144/65d8510a7a14f-6389105.jpeg"
+              class="card-img-top" alt="Product Image">
+            <div class="card-body">
+              <h5 class="card-title">Кроссовки</h5>
+              <p class="card-text">Удобные и стильные кроссовки для бега.</p>
+              <div class="right-section">
+                <button class="btn btn-primary add-to-cart-btn" data-product-id="1" data-product-name="Кроссовки"
+                  data-product-price="2000">Добавить в корзину</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="https://megasport.ua/api/s3/images/megasport-dev/products/3555570144/65d8510a7a14f-6389105.jpeg"
+              class="card-img-top" alt="Product Image">
+            <div class="card-body">
+              <h5 class="card-title">Кроссовки</h5>
+              <p class="card-text">Удобные и стильные кроссовки для бега.</p>
+              <div class="right-section">
+                <button class="btn btn-primary add-to-cart-btn" data-product-id="1" data-product-name="Кроссовки"
+                  data-product-price="2000">Добавить в корзину</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="https://megasport.ua/api/s3/images/megasport-dev/products/3555570144/65d8510a7a14f-6389105.jpeg"
+              class="card-img-top" alt="Product Image">
+            <div class="card-body">
+              <h5 class="card-title">Кроссовки</h5>
+              <p class="card-text">Удобные и стильные кроссовки для бега.</p>
+              <div class="right-section">
+                <button class="btn btn-primary add-to-cart-btn" data-product-id="1" data-product-name="Кроссовки"
+                  data-product-price="2000">Добавить в корзину</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="https://megasport.ua/api/s3/images/megasport-dev/products/3555570144/65d8510a7a14f-6389105.jpeg"
+              class="card-img-top" alt="Product Image">
+            <div class="card-body">
+              <h5 class="card-title">Кроссовки</h5>
+              <p class="card-text">Удобные и стильные кроссовки для бега.</p>
+              <div class="right-section">
+                <button class="btn btn-primary add-to-cart-btn" data-product-id="1" data-product-name="Кроссовки"
+                  data-product-price="2000">Добавить в корзину</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="https://megasport.ua/api/s3/images/megasport-dev/products/3555570144/65d8510a7a14f-6389105.jpeg"
+              class="card-img-top" alt="Product Image">
+            <div class="card-body">
+              <h5 class="card-title">Кроссовки</h5>
+              <p class="card-text">Удобные и стильные кроссовки для бега.</p>
+              <div class="right-section">
+                <button class="btn btn-primary add-to-cart-btn" data-product-id="1" data-product-name="Кроссовки"
+                  data-product-price="2000">Добавить в корзину</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Повторите для других товаров, если нужно -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Модальное окно для корзины -->
+  <div id="cart-modal" class="cart-modal">
+    <div class="cart-header">
+      <h4>Ваша корзина</h4>
+      <button id="cart-close" class="btn btn-secondary">×</button>
+    </div>
+    <div id="cart-items">
+      <!-- Здесь будут отображаться добавленные товары -->
+    </div>
+    <div id="cart-footer">
+      <form id="order-form">
+        <div class="mb-3">
+          <label for="user-name" class="form-label">Имя</label>
+          <input type="text" class="form-control" id="user-name" required>
+        </div>
+        <div class="mb-3">
+          <label for="user-lastname" class="form-label">Фамилия</label>
+          <input type="text" class="form-control" id="user-lastname" required>
+        </div>
+        <div class="mb-3">
+          <label for="user-contact" class="form-label">Контактный телефон</label>
+          <input type="text" class="form-control" id="user-contact" required>
+        </div>
+        <div class="mb-3">
+          <label for="user-email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="user-email" required>
+        </div>
+        <div class="mb-3">
+          <label for="user-password" class="form-label">Пароль</label>
+          <input type="password" class="form-control" id="user-password" required>
+        </div>
+        <button id="cart-checkout" class="btn btn-success">Оформить доставку</button>
+        <button id="cart-buy" class="btn btn-primary">Купить</button>
+      </form>
+    </div>
+  </div>
+<div class="footer"></div>
+                <div class="foot"></div>
+                    <div class="logo"></div>
+                        <img src="https://adidasproductportal.vercel.app/adidas.png" alt="" style="width: 100px; height: 70px;">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+
+</html>
